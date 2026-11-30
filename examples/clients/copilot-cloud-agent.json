@@ -1,0 +1,14 @@
+{
+  "mcpServers": {
+    "promptgale": {
+      "type": "http",
+      "url": "https://promptgale.com/mcp",
+      "headers": {
+        "X-API-Key": "$COPILOT_MCP_PROMPTGALE_KEY"
+      },
+      "tools": [
+        "*"
+      ]
+    }
+  }
+}

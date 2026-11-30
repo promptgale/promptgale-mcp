@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "promptgale": {
+      "type": "streamableHttp",
+      "url": "https://promptgale.com/mcp"
+    }
+  }
+}

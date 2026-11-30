@@ -1,0 +1,15 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.promptgale/mcp",
+  "title": "PromptGale",
+  "description": "Ask ChatGPT, Gemini, Perplexity, AI Overviews and more by country; get answers, sources and brands.",
+  "version": "0.3.0",
+  "websiteUrl": "https://promptgale.com/mcp-server",
+  "icons": [
+    { "src": "https://promptgale.com/icon.svg", "mimeType": "image/svg+xml", "sizes": ["any"] },
+    { "src": "https://promptgale.com/apple-icon.png", "mimeType": "image/png", "sizes": ["180x180"] }
+  ],
+  "remotes": [
+    { "type": "streamable-http", "url": "https://promptgale.com/mcp" }
+  ]
+}

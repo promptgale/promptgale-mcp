@@ -1,0 +1,8 @@
+{
+  "mcp": {
+    "promptgale": {
+      "type": "remote",
+      "url": "https://promptgale.com/mcp"
+    }
+  }
+}

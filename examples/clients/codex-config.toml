@@ -1,0 +1,4 @@
+# ~/.codex/config.toml
+[mcp_servers.promptgale]
+url = "https://promptgale.com/mcp"
+tool_timeout_sec = 300

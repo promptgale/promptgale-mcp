@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "promptgale": {
+      "command": "npx",
+      "args": [
+        "-y",
+        "mcp-remote",
+        "https://promptgale.com/mcp"
+      ]
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "identifier": "promptgale",
+  "name": "PromptGale",
+  "version": "0.3.0",
+  "description": "Ask ChatGPT, Gemini, Perplexity, AI Overviews and more by country; get answers, sources and brands.",
+  "author": "PromptGale",
+  "authorUrl": "https://github.com/promptgale",
+  "homepage": "https://promptgale.com/mcp-server",
+  "cloudEndpoint": "https://promptgale.com/mcp",
+  "icon": "https://promptgale.com/icon.svg",
+  "category": "developer",
+  "tags": ["ai-search", "chatgpt", "perplexity", "gemini", "ai-overviews", "brand-monitoring", "geo", "remote"]
+}

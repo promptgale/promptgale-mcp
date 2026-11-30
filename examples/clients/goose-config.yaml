@@ -1,0 +1,7 @@
+# ~/.config/goose/config.yaml
+extensions:
+  promptgale:
+    type: streamable_http
+    uri: https://promptgale.com/mcp
+    timeout: 300
+    enabled: true

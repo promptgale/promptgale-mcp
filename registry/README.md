@@ -2,7 +2,7 @@
 
 Drafts of the files some MCP directories ask for, kept here so they stay in sync with the server.
 
-- `docker/promptgale/`: entry for [docker/mcp-registry](https://github.com/docker/mcp-registry) (remote server, OAuth). It is copied into `servers/promptgale/` of a fork of that repo when the PR is copied into `servers/promptgale/` of a fork of that repo when the PR is opened.
+- `docker/promptgale/`: entry for [docker/mcp-registry](https://github.com/docker/mcp-registry) (remote server, OAuth). It is copied into `servers/promptgale/` of a fork of that repo when the PR is opened.
 
 Files at the repo root used by directories:
 

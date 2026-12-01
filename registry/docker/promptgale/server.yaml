@@ -3,7 +3,7 @@ type: remote
 dynamic:
   tools: true
 meta:
-  "category": search
+  category: search
   tags:
     - search
     - ai
@@ -11,7 +11,7 @@ meta:
     - remote
 about:
   title: PromptGale
-  description: Ask ChatGPT, Gemini, Perplexity, Google AI Overviews and more from a chosen country and get the answer, its cited sources, the searches it ran, and brand mentions.
+  description: Ask ChatGPT, Gemini, Perplexity, Google AI Overviews and more from a chosen country and get the answer, its cited sources, the searches it ran and brand mentions.
   icon: https://www.google.com/s2/favicons?domain=promptgale.com&sz=64
 remote:
   transport_type: streamable-http
